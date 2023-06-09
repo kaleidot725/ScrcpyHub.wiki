@@ -55,10 +55,16 @@ ScrcpyHubが起動したら、右上の「設定アイコン」をクリック�
 
 手順2で展開したscrcpy-win64-2.0のフォルダにあるadb.exeとscrcpy.exeのファイルパスをコピーして、ADB LocationとScrcpy Locationに貼り付けて「Save」をクリックする。
 
-https://github.com/kaleidot725/ScrcpyHub/assets/23740796/b31a6cf2-a4ef-4560-8deb-8a0d68583626
+https://github.com/kaleidot725/ScrcpyHub/assets/23740796/51e555f0-12ab-41f0-822f-ceacdfec884c
+
 
 # 6. 動作確認する
 
-ScrcpyHubのセットアップが完了した状態で「開発者向けオプションのUSBデバッグを有効化したAndroid端末」を接続すると、 以下のようにScrcpyHubの端末一覧に表示されてミラーリングができるようになります。
+ScrcpyHubのセットアップが完了した状態で「開発者向けオプションのUSBデバッグを有効化したAndroid端末」を接続すると、  
+以下のようにScrcpyHubの端末一覧に表示されてミラーリングができるようになります。
 
+https://github.com/kaleidot725/ScrcpyHub/assets/23740796/675238f5-91c1-43d0-aa7d-4afa6a0dccf2
 
+※「開発者向けオプションのUSBデバッグを有効化」がわからない方は下記の参考資料を確認ください。
+
+- [AndroidでUSBデバッグを有効/無効にする方法! 設定をオンオフ切り替えよう](https://sp7pc.com/google/android/39763)
