@@ -1,10 +1,10 @@
-## 1. scrcpyをダウンロードする
+# 1. scrcpyをダウンロードする
 
 [scrcpy v2.0.0](https://github.com/Genymobile/scrcpy/releases/tag/v2.0)の[scrcpy-win64-v2.0.zip](https://github.com/Genymobile/scrcpy/releases/download/v2.0/scrcpy-win64-v2.0.zip)を選択してscrcpyをダウンロードする。
 
 ![image](https://github.com/kaleidot725/ScrcpyHub/assets/23740796/8c868090-ba99-4089-930a-3e8b52a1fe9a)
 
-## 2. ダウンロードしたscrcpy-win64-v2.0.zipを任意の場所に展開(解凍)する
+# 2. ダウンロードしたscrcpy-win64-v2.0.zipを任意の場所に展開(解凍)する
 
 scrcpy-win64-v2.0.zipが保存されている場所を確認する。
 
@@ -14,13 +14,13 @@ scrcpy-win64-v2.0.zipをzip解凍ツールで展開する。(今回はダウン�
 
 ![image](https://github.com/kaleidot725/ScrcpyHub/assets/23740796/de57cb85-59f2-4574-9ac3-c5b9b38ff2fe)
 
-## 3. ScrcpyHubのインストーラーをダウンロードする
+# 3. ScrcpyHubのインストーラーをダウンロードする
 
 [Scrcpy v2.1.0](https://github.com/kaleidot725/ScrcpyHub/releases/tag/v2.1.0)の[ScrcpyHub-2.1.0.msi](https://github.com/kaleidot725/ScrcpyHub/releases/download/v2.1.0/ScrcpyHub-2.1.0.msi)を選択してScrpyHubのインストーラーダウンロードする
 
 ![image](https://github.com/kaleidot725/ScrcpyHub/assets/23740796/255a5804-1cb0-4480-b628-69d1476b8df7)
 
-## 4. ScrcpyHubのインストールする
+# 4. ScrcpyHubのインストールする
 
 ダウンロードしたScrcpyHubのインストーラーを起動して下記の手順でScrcpyHubをインストールします。
 
